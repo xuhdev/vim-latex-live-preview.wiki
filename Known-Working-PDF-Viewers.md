@@ -7,3 +7,4 @@ Generally, a PDF viewer with auto reload feature should work with vim-latex-live
 - [Skim](http://skim-app.sourceforge.net/) (doesn't work well when the pdf file updates too frequently): `let g:livepreview_previewer = 'open -a Skim'`
 - [Preview](http://en.wikipedia.org/wiki/Preview_(Mac_OS)) (OS X): `let g:livepreview_previewer = 'open -a Preview'`, the preview only updates when you move the focus on the Preview application.
 - [MuPDF](http://mupdf.com/): `let g:livepreview_previewer = 'mupdf'`
+- Veprerex Works Great, https://packages.debian.org/jessie/tex/vprerex Or for ubuntu http://manpages.ubuntu.com/manpages/xenial/man1/vprerex.1.html
