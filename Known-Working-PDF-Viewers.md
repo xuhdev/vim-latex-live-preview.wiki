@@ -3,7 +3,6 @@ Generally, a PDF viewer with auto reload feature should work with vim-latex-live
 - [Evince](http://projects.gnome.org/evince/) (Built-in): `let g:livepreview_previewer = 'evince'`
   - On OS X: Evince 3 or later from MacPorts works
 - [Okular](http://okular.kde.org/) (Built-in): `let g:livepreview_previewer = 'okular'`
-- [Zathura](http://pwmt.org/projects/zathura/): `let g:livepreview_previewer = 'zathura'`
 - [Skim](http://skim-app.sourceforge.net/) (doesn't work well when the pdf file updates too frequently): `let g:livepreview_previewer = 'open -a Skim'`
 - [Preview](http://en.wikipedia.org/wiki/Preview_(Mac_OS)) (OS X): `let g:livepreview_previewer = 'open -a Preview'`, the preview only updates when you move the focus on the Preview application.
 - [MuPDF](http://mupdf.com/): `let g:livepreview_previewer = 'mupdf'`
