@@ -11,3 +11,4 @@ Generally, a PDF viewer with auto reload feature should work with vim-latex-live
 - [GV](https://packages.ubuntu.com/search?keywords=gv) works flawlessly, can handle very fast updates。
 Note: To enable updating in gv you must go to the top left ui icon that says "State" Then while holding left mouse button scrolling on top of "Watch file" It will make gv watch the pdf file for live updates. To complete it let go of the left mouse button and it will be selected. Happy coding!
 `let g:livepreview_previewer = 'gv'`
+- [xreader](https://github.com/linuxmint/xreader) works as expected: `let g:livepreview_previewer = 'xreader'`
